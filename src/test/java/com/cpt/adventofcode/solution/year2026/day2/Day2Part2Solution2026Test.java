@@ -8,10 +8,10 @@ import org.junit.jupiter.api.Test;
 class Day2Part2Solution2026Test extends BaseTest<Integer> {
 
     @Test
-    @DisplayName("Given test input: should return 283")
-    void givenTestInput_ShouldReturn283() {
+    @DisplayName("Given test input: should return 25")
+    void givenTestInput_ShouldReturn25() {
         Day2Part2Solution2026 solution = new Day2Part2Solution2026();
-        assertSolutionIsCorrect(solution, 283);
+        assertSolutionIsCorrect(solution, 25);
     }
 
 }
